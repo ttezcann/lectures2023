@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Conspiracy theories
@@ -37,4 +39,4 @@ layout:
 
 ## Video
 
-{% embed url="https://drive.google.com/file/d/1Jxk2g4EVuHLdUjBKwfnVrKB0qIkwdZol/view?usp=drive_link" %}
+{% embed url="https://drive.google.com/file/d/1Jxk2g4EVuHLdUjBKwfnVrKB0qIkwdZol/view" %}

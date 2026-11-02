@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # The sociological eye
@@ -37,4 +39,4 @@ layout:
 
 ## Video
 
-{% embed url="https://drive.google.com/file/d/1ZI2LxAYPklOnppK8oi7YpqHJI9yHyajs/view?usp=drive_link" %}
+{% embed url="https://drive.google.com/file/d/1ZI2LxAYPklOnppK8oi7YpqHJI9yHyajs/view" %}

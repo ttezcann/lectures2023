@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Cognitive influences on critical thinking
@@ -37,4 +39,4 @@ layout:
 
 ## Video
 
-{% embed url="https://drive.google.com/open?id=1ql1AKhNtXm0z-uD_CkrOOek0OJM4xIpO&usp=drive_fs" %}
+{% embed url="https://drive.google.com/file/d/1ql1AKhNtXm0z-uD_CkrOOek0OJM4xIpO/view" %}

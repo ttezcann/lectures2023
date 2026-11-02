@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Misinformation and disinformation
@@ -37,4 +39,4 @@ layout:
 
 ## Video
 
-{% embed url="https://drive.google.com/open?id=1CiobhOBIbHnGarbgEa_aQsU5-Jclf66g&usp=drive_fs" %}
+{% embed url="https://drive.google.com/file/d/1CiobhOBIbHnGarbgEa_aQsU5-Jclf66g/view" %}
