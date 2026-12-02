@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Qualitative (Content analysis) FINAL research memo guideline and rubric
@@ -34,7 +36,7 @@ layout:
 
 ## 3. Word count
 
-Minimum 2,500 words of text excluding bibliography.
+Minimum 2,500 words of text excluding references.
 
 ## The goal
 
@@ -159,7 +161,7 @@ You need to upload the PDFs of all the cited peer-reviewed journal articles (12 
 
 1. You created a slide on this section on "Final presentation submission."
 2. Open "Final presentation submission" slides. Paste the text on the "Discussion and conclusion" slide under the "6. Discussion and Conclusion" section in your final research memo.
-3. Improve each point by providing more details in paragraphs. Use citations.
+3. Improve each point by providing more details in paragraphs. Use citations, if necessary.
 {% endstep %}
 
 {% step %}
@@ -211,7 +213,7 @@ You need to upload the PDFs of all the cited peer-reviewed journal articles (12 
     Suggest some ways in which your findings have implications for theories relating to your area of interest. It is valuable to propose areas of further research that are suggested by your findings.
 7.  **Coding file:** Put the data coding file link here (My data).&#x20;
 
-    File <mark style="color:red;">➜</mark> Share <mark style="color:red;">➜</mark> Share with others <mark style="color:red;">➜</mark>  Copy link. If I do not have access to this document, you will no credit.
+    File <mark style="color:red;">➜</mark> Share <mark style="color:red;">➜</mark> Share with others <mark style="color:red;">➜</mark>  Copy link. If I do not have access to this document, you will get no credit.
 8. **References (Bibliography):** Provide the end-text citations of 12 sources (ONLY peer-reviewed journal articles) that you already provided the in-text citations in APA style. Books, book chapters, or other sources, such as reports found on google or websites, are NOT acceptable.
 9. &#x20;**Self-grade sheet**
 
@@ -221,9 +223,9 @@ As no two research papers are the same, grading will be a somewhat subjective bu
 
 I will rate your research papers from these items and the sum will represent your research paper grade. The grading of each item will be based on how clearly and completely you address each question posed.
 
-Below I provide a list of things I expect to find in all research papers. These are the things on which I will assess the research papers and assign grades. The research paper is worth 100 points, and there are items below, which are worth 3 to 15 points each.&#x20;
+Below I provide a list of things I expect to find in all research papers. These are the things on which I will assess the research papers and assign grades. The research paper is worth 100 points, and there are items below, which are worth 3 to 12 points each.&#x20;
 
-I place no strict limits on the length of each section. Your goal is to specifically discuss and justify your research, which generally takes 2,500 words of text (12-point Times New Roman font with 1” margins, (single spaced typed), excluding bibliography references. If you do not meet the minimum word count (2,500 words), your grade will be adjusted proportionally.
+I place no strict limits on the length of each section. Your goal is to specifically discuss and justify your research, which generally takes 2,500 words of text (12-point Times New Roman font with 1” margins: don't change the settings - single spaced typed), excluding references. If you do not meet the minimum word count (2,500 words), your grade will be adjusted proportionally.
 
 ## 9. Rubric
 
@@ -245,16 +247,17 @@ I place no strict limits on the length of each section. Your goal is to specific
 
 <mark style="color:red;">Theoretical structure</mark>
 
+* Did you broadly review the literature to articulate a theoretical basis for your hypotheses and a justification for your research question?
 * Did you clearly define your key concepts?
-* &#x20;Did you adequately review the literature in three subsections (3.1, 3.2, and 3.3) to articulate a theoretical basis for your hypotheses and a justification for your research question?
-* Did you provide at least two citations for each subsection (3.1, 3.2, and 3.3)?
+* Did you adequately review the literature in three subsections (3.1, 3.2, and 3.3) to articulate a theoretical basis for your hypotheses and a justification for your research question?
+* Did you provide at least two different citations for each subsection (3.1, 3.2, and 3.3)?
 * Did you clearly state your hypotheses and their reasoning?
 
 <mark style="color:red;">Methodology</mark>
 
 * Did you discuss what content you analyze?
 * Did you discuss your method of selecting media sources?
-* Did you paste the links of your data sources? (paste the links after the references)
+* Did you paste the links of your data sources? (paste the links after this section)
 
 <mark style="color:red;">Results</mark>
 
