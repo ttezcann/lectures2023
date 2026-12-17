@@ -33,7 +33,7 @@ Feel free to submit assignments during the break if you wish. I will grade the a
 **\[gr] Class policies (must be submitted second)**  <mark style="color:red;">(due by 12/22 - 11:59 pm)</mark>
 
 * When graded, you will receive a notification email with feedback. Follow the feedback and resubmit it until you receive full credit within the deadline.&#x20;
-* DO NOT submit this assignment before getting full credit from the "\[gr] Google Drive assignment (must be submitted first)" assignment.
+* DO NOT submit this assignment before receiving at least 70/100 from the "\[gr] Google Drive assignment (must be submitted first)" assignment.
 {% endstep %}
 {% endstepper %}
 
