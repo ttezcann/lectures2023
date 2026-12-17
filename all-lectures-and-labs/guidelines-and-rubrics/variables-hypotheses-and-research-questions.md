@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Variables, hypotheses, and research questions
@@ -63,7 +65,7 @@ Empirical social research uses data to examine potential relationships between s
     * <mark style="color:blue;">**Independent variable 2:**</mark> Contact level with natives
     * <mark style="color:purple;">**Independent variable 3:**</mark> Discrimination
 
-<figure><img src="../../.gitbook/assets/image.png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 ### <mark style="color:$primary;">Hypotheses</mark>
 
@@ -73,7 +75,7 @@ Empirical social research uses data to examine potential relationships between s
 * **Hypothesis 2:** I expect to find that <mark style="color:blue;">**contact level with natives**</mark> **(Independent variable 2)** decreases <mark style="color:$warning;">**return migration**</mark> **(Dependent variable)**&#x20;
 * **Hypothesis 3:** I expect to find that <mark style="color:purple;">**discrimination**</mark>**&#x20;(Independent variable 3)** increases <mark style="color:$warning;">**return migration**</mark>**&#x20;(Dependent variable)**
 
-<figure><img src="../../.gitbook/assets/image (1).png" alt="" width="375"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt="" width="375"><figcaption></figcaption></figure>
 
 As there are three independent variables, there are three hypotheses.&#x20;
 

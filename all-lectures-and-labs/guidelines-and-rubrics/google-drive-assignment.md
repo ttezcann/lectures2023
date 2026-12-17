@@ -17,6 +17,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Google Drive assignment
@@ -111,37 +113,13 @@ Go to [https://drive.google.com/drive](https://drive.google.com/drive) and make 
 
 {% tabs fullWidth="true" %}
 {% tab title="Fall 26" %}
-Week 1 (08/24 - 08/30)
+Week 1 (12/21 - 12/27)
 
-Week 2 (08/31 - 09/06)
+Week 2 (12/28 - 01/03)
 
-Week 3 (09/07 - 09/13)
+Week 3 (01/04 - 01/10)
 
-Week 4 (09/14 - 09/20)
-
-Week 5 (09/21 - 09/27)
-
-Week 6 (09/28 - 10/04)
-
-Week 7 (10/05 - 10/11)
-
-Week 8 (10/12 - 10/18)
-
-Week 9 (10/19 - 10/25)
-
-Week 10 (10/26 - 11/01)
-
-Week 11 (11/02 - 11/08)
-
-Week 12 (11/09 - 11/15)
-
-Week 13 (11/16 - 11/22)
-
-Week 14 (11/30 - 12/06)
-
-Week 15 (12/07 - 12/13)
-
-Week 16 (12/14 - 12/20)
+Week 4 (01/11 - 01/17)
 {% endtab %}
 {% endtabs %}
 

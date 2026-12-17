@@ -12,7 +12,7 @@ This page will make you familiar with the course, structure, what to expect, and
 
 ## <mark style="color:orange;">Syllabus</mark> <a href="#syllabus" id="syllabus"></a>
 
-[The syllabus is here](https://docs.google.com/document/d/1ZYkITPG_aUN8j0trxkFQ2QzO6FnVVdkO/edit?usp=sharing\&ouid=100179871492576617561\&rtpof=true\&sd=true), also under the "Resources" module of Canvas (The first module).
+[The syllabus is here](https://docs.google.com/document/d/10W2oIfZtkKHjBkYi_Fu-V7FMgVT1A77R/edit?usp=sharing\&ouid=100179871492576617561\&rtpof=true\&sd=true), also under the "Resources" module of Canvas (The first module).
 
 ## <mark style="color:orange;">"\[gr] Getting ready for the class" assignments (Module: Getting ready for the class)</mark> <a href="#getting-ready-for-the-class-module-assignments" id="getting-ready-for-the-class-module-assignments"></a>
 
@@ -22,24 +22,18 @@ Feel free to submit assignments during the break if you wish. I will grade the a
 
 {% stepper %}
 {% step %}
-**\[gr] Google Drive assignment (must be submitted first)** <mark style="color:red;">(due by 12/22 - 11:58 pm)</mark>
+**\[gr] Google Drive assignment (must be submitted first)** <mark style="color:red;">(due by 12/21 - 11:59 pm)</mark>
 
 * There is a video instruction for this assignment.
 * This assignment needs to be submitted first. When graded, you will receive a notification email with feedback. Follow the feedback and resubmit it until you receive full credit within the deadline.&#x20;
-* Without getting full credit from the “Google Drive Assignment” (comes with unlimited attempts within the deadline), students cannot continue the course.
+* Without at least 70/100 from the “Google Drive Assignment” (comes with unlimited attempts within the deadline), students cannot continue the course.
 {% endstep %}
 
 {% step %}
-**\[gr] Syllabus quiz (must be submitted second)**  <mark style="color:red;">(due by 12/22 - 11:59 pm)</mark>
-
-* No resubmission option. No backtracking. No time limit.
-{% endstep %}
-
-{% step %}
-**\[gr] Canvas notification settings assignment (must be submitted third)**  <mark style="color:red;">(due by 12/23 - 11:59 pm)</mark>
+**\[gr] Class policies (must be submitted second)**  <mark style="color:red;">(due by 12/22 - 11:59 pm)</mark>
 
 * When graded, you will receive a notification email with feedback. Follow the feedback and resubmit it until you receive full credit within the deadline.&#x20;
-* DO NOT submit this assignment before getting full credit from the "\[gr] Google Drive assignment (the assignment that must be submitted first)" assignment.
+* DO NOT submit this assignment before getting full credit from the "\[gr] Google Drive assignment (must be submitted first)" assignment.
 {% endstep %}
 {% endstepper %}
 
@@ -55,9 +49,9 @@ Below is a sample overview from SOC120 class, which includes five lectures for W
 4. Propaganda
 5. Conspiracy theories
 
-Each lecture is accompanied by two assignments (indented items are assignments associated with the specific lecture above):
+Each lecture is accompanied by an assignments (the indented item is the assignment associated with the specific lecture above):
 
-<figure><img src="../../.gitbook/assets/SCR-20251219-htzp-2.png" alt="" width="555"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/SCR-20261216-oitu-2.png" alt=""><figcaption></figcaption></figure>
 
 ### <mark style="color:orange;">Where are the readings, slides, and lecture videos?</mark>
 
@@ -67,33 +61,28 @@ Click on the lecture names (see figure above) to see the readings, slides, and l
 
 ## <mark style="color:orange;">Deadlines</mark> <a href="#deadlines" id="deadlines"></a>
 
-<figure><img src="../../.gitbook/assets/image (213).png" alt="Table explaining the deadline structure as described below."><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
 1. After the deadline has passed, Canvas will automatically give a zero, but students are granted one (1) additional (flexibility) day to submit their work without a deduction.
-2. Once the assignment deadline and the flexibility day has passed, students are granted an additional three-day window to submit their work.&#x20;
-   1. <mark style="color:red;">10% deduction</mark> will be applied for the first day of delay after the flexibility day,
-   2. <mark style="color:red;">15% deduction</mark> for the second day of delay,
-   3. <mark style="color:red;">20% deduction</mark> for the third day of delay. Then the submission window closes.
+2. Once the assignment deadline and the flexibility day has passed, students are granted an more day to submit their work.&#x20;
+   1. <mark style="color:red;">10% deduction</mark> will be applied for one day of delay after the flexibility day,
+   2. Then the submission window closes.
 
 ### <mark style="color:orange;">Where are the due dates?</mark> <a href="#deadlines" id="deadlines"></a>
 
-<div data-full-width="false"><figure><img src="../../.gitbook/assets/SCR-20251212-lcjz-2.png" alt="Table explaining where to find due date information as described below."><figcaption></figcaption></figure></div>
+<figure><img src="../../.gitbook/assets/SCR-20261216-okkc-2.png" alt=""><figcaption></figcaption></figure>
 
 1. The Modules page show each assignment's due date.
 2. When you click on the assignment, you see more details, such as "Due" again, and
 3. &#x20;"Available until" information:
-   1. For this sample assignment, the due date is Oct 2 - 11:59:00pm.
-   2. After the deadline has passed, students can submit this assignment by Oct 3 - 11:59:00pm without a deduction <mark style="color:red;">(1 day late; no deduction)</mark>.&#x20;
-   3. If submitted by  Oct 4 - 11:59:00pm, the maximum grade could be 90 <mark style="color:red;">(2 days late; 10% deduction)</mark>.&#x20;
-   4. If submitted by  Oct 5 - 11:59:00pm, the maximum grade could be 85 <mark style="color:red;">(3 days late; 15% deduction)</mark>.
-   5. If submitted by  Oct 6 - 11:59:00pm, the maximum grade could be 80 <mark style="color:red;">(4 days late; 20% deduction)</mark>.&#x20;
-   6. Then the submission window closes. Not possible to submit this assignment.
+   1. For this sample assignment, the due date is Jan 4 - 11:59:00pm.
+   2. After the deadline has passed, students can submit this assignment by Jan 5 - 11:59:00pm without a deduction <mark style="color:red;">(1 day late; no deduction)</mark>.&#x20;
+   3. If submitted by Jan 6 - 11:59:00pm, the maximum grade could be 90 <mark style="color:red;">(2 days late; 10% deduction)</mark>.&#x20;
+   4. Then the submission window closes. Not possible to submit this assignment.
 
 ## <mark style="color:orange;">Assignments</mark> <a href="#assignments" id="assignments"></a>
 
 1. **Lecture assignments**: Each lecture comes with an assignment.
-2. **Lecture quizzes**: Each lecture comes with a quiz.
-   1. **\[Optional] Lecture reflection**: No need to submit a lecture reflection if you're satisfied with your lecture quiz.  Low in-class quizzes can be compensated with a [lecture reflection](https://ttezcan.gitbook.io/lectures/all-lectures-and-labs/guidelines-and-rubrics/lecture-reflections#video-reflection-guidelines).
 
 {% hint style="success" %}
 There will be no exam.
@@ -135,7 +124,6 @@ There will be no exam.
 2. Review the slides and take notes.
 3. Watch the lecture video and take notes.
 4. Complete the lecture assignment.
-5. Review your notes, then take the lecture quiz.
 
 ## <mark style="color:orange;">Late enrollment</mark> <a href="#late-enrollment" id="late-enrollment"></a>
 
